@@ -1,9 +1,9 @@
-<h1><strong>DeltaForge</strong></h1>
+<h1><strong>InsightForge</strong></h1>
 
-<h2><strong>DeltaForge – End-to-End Databricks × DBT Lakehouse Data Engineering Project</strong></h2>
+<h2><strong>InsightForge – End-to-End Databricks × DBT Lakehouse Data Engineering Project</strong></h2>
 
 <p>
-DeltaForge is a production-grade data engineering project built using Databricks, Apache PySpark, Delta Lake, and DBT.
+InsightForge is a production-grade data engineering project built using Databricks, Apache PySpark, Delta Lake, and DBT.
 It is a comprehensive, production-ready solution implementing the Medallion Architecture (Bronze–Silver–Gold) for a flight booking analytics system with dynamic, reusable pipeline frameworks.
 </p>
 
